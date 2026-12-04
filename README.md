@@ -1,12 +1,12 @@
 # amOS Icons
 
-Web-hosted copies of the custom icons used across the Active Measures OS (amOS). The repo exists so the Markdown copies of OS page templates can load their icons by URL instead of by a local file path. It is not where the icons are kept or edited.
+Web-hosted copies of the custom icons used across the amOS. The repo exists so the Markdown copies of OS page templates can load their icons by URL instead of by a local file path. It is not where the icons are kept or edited.
 
 ## Where the icons live
 
 | Location | Role |
 | :-- | :-- |
-| Google Drive ▸ Active Measures ▸ 4. System & Assets ▸ 4.3 – Covers & Images ▸ OS Icons | **Master.** The authoritative set. |
+| GD ▸ AM ▸ 4. ▸ 4.3 – C&I ▸ OSI | **Master.** The authoritative set. |
 | Notion (custom emoji) | Uploaded copies, used on OS pages. |
 | This repo (`icons/`) | Copy, served by URL for the Markdown templates. Never edited here first. |
 
